@@ -48,7 +48,7 @@ Usage of ftrans:
   To launch a signaling server: ftrans --mode server
 
   -mode string
-        Server(signaling server) or client(sender or reciever) (default "client")
+        Server(signaling server) or client(sender or receiver) (default "client")
   -sig string
         Signaling server address (default "wss://ftrans.cs3238.com/ws")
   -stun string
