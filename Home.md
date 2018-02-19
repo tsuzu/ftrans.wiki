@@ -33,10 +33,12 @@ ftrans helloworld
 
 # ロードマップ
 - シグナリングサーバ経由でのE2EEを可能にし、より安全なファイル転送のサポート
+    - これによりMITM攻撃のリスクが大幅に軽減され安全な通信が可能になります。
 - パスワードの自動生成
+    - 人間がランダムなパスワードを考えようとしても完全なランダムとはなり得ないため自動生成を利用可能にしセキュリティを向上します。
 
 # 自前シグナリングサーバ 
-`ftrans --mode server`で起動するとシグナリングサーバが起動します。環境変数LISTEN(デフォルト :80)でListenするので<span>ws&#58;//hoge.address/ws</span>のようにftransの-sigオプションに渡してください。  
+`ftrans --mode server`で起動するとシグナリングサーバが起動します。環境変数LISTEN(デフォルト :80)でListenするので<span>ws&#58;//your.address/ws</span>のようにftransの-sigオプションに渡してください。  
 HTTPSは未実装のためリバースプロキシ等を利用して行うようにしてください。([traefik](https://traefik.io)オススメです)
 
 # ftrans -h
