@@ -20,16 +20,18 @@ chmod +x ftrans
 
 一方のコンピュータ上で
 ```
-ftrans helloworld a.txt b.mp3 c.mp4
+$ ftrans send .vimrc ~/.ssh/id_rsa.pub portrait.jpg
+20XX/XX/XX XX:XX:XX Your password: password
 ```
 
 他方のコンピュータで
 ```
-ftrans helloworld
+$ ftrans rec -p password
 ```
 
 とするだけで転送が可能です。  
-***※パスワードは他人にわからないものにしてください。***
+"-p"オプションを利用すれば任意のパスワードを設定できます。
+***※パスワードを自分で設定した場合は他人にわからないものにしてください。***
 
 # ロードマップ
 - シグナリングサーバ経由でのE2EEを可能にし、より安全なファイル転送のサポート
