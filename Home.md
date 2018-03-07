@@ -26,7 +26,7 @@ $ ftrans send .vimrc ~/.ssh/id_rsa.pub portrait.jpg
 
 他方のコンピュータで
 ```
-$ ftrans rec -p password
+$ ftrans recv -p password
 ```
 
 とするだけで転送が可能です。  
