@@ -44,19 +44,24 @@ HTTPSは未実装のためリバースプロキシ等を利用して行うよう
 
 # ftrans -h
 ```
-Usage of ftrans:
-  ftrans [options] password [file paths...]
-  If no path is passed, this runs as a reciever.
+NAME:
+   ftrans - Transfer files from one peer to the other peer over encrypted P2P connection
 
-  To launch a signaling server: ftrans --mode server
+USAGE:
+   ftrans [global options] command [command options] [arguments...]
 
-  -mode string
-        Server(signaling server) or client(sender or receiver) (default "client")
-  -sig string
-        Signaling server address (default "wss://ftrans.cs3238.com/ws")
-  -stun string
-        STUN server addresses(split with ',') (default "stun.l.google.com:19302")
-  -v    Show version
+VERSION:
+   v1.1-beta2
+
+COMMANDS:
+     send           Send files to peer
+     receive, recv  Receive files from peer
+     signaling      Launch a signaling server
+     help, h        Shows a list of commands or help for one command
+
+GLOBAL OPTIONS:
+   --help, -h     show help
+   --version, -v  print the version
 ```
 
 # Q&A
