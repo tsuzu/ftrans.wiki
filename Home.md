@@ -9,7 +9,14 @@
 - ホスト環境から仮想マシンや、PCからVPSなどへの設定ファイル等の転送に便利
 
 # インストール
-[Releases](https://github.com/cs3238-tsuzu/ftrans/releases)から最新のバイナリをダウンロードするか、goがインストールされている場合はgo getでインストール可能です
+[Releases](https://github.com/cs3238-tsuzu/ftrans/releases)から最新のバイナリをダウンロードすることができます。  
+バイナリが提供されていない場合や自分でビルドしたい場合は以下のようにしてください。
+
+```
+$ go get -u -d github.com/cs3238-tsuzu/ftrans
+$ cd $GOPATH/src/github.com/cs3238-tsuzu/ftrans
+$ make # On windows, make BINARY_NAME=ftrans.exe
+```
 
 # 使い方
 Tagsからリンクをコピーして、
