@@ -47,7 +47,7 @@ $ ftrans recv -p password
 - ディレクトリ転送のサポート
 
 # 自前シグナリングサーバ 
-`ftrans --mode server`で起動するとシグナリングサーバが起動します。環境変数LISTEN(デフォルト :80)でListenするので<span>ws&#58;//your.address/ws</span>のようにftransの-sigオプションに渡してください。  
+`ftrans signaling`で起動するとシグナリングサーバが起動します。環境変数LISTEN(デフォルト :80)でListenするので<span>ws&#58;//your.address/ws</span>のようにftransの-sigオプションに渡してください。  
 HTTPSは未実装のためリバースプロキシ等を利用して行うようにしてください。([traefik](https://traefik.io)オススメです)
 
 # ftrans -h
