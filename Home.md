@@ -16,6 +16,7 @@ Tagsからリンクをコピーして、
 ```
 curl -sSL [link to binary] > ftrans  # Windowsではftrans.exe
 chmod +x ftrans
+mv ftrans /usr/local/bin
 ```
 
 一方のコンピュータ上で
@@ -30,7 +31,7 @@ $ ftrans recv -p password
 ```
 
 とするだけで転送が可能です。  
-"-p"オプションを利用すれば任意のパスワードを設定できます。
+"-p"オプションを利用すれば任意のパスワードを設定できます。指定しない場合自動生成されます。
 ***※パスワードを自分で設定した場合は他人にわからないものにしてください。***
 
 # ロードマップ
