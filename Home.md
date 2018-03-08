@@ -52,7 +52,7 @@ USAGE:
    ftrans [global options] command [command options] [arguments...]
 
 VERSION:
-   v1.1-beta2
+   v1.1
 
 COMMANDS:
      send           Send files to peer
